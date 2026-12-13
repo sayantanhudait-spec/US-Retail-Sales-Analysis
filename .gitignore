@@ -1,34 +1,12 @@
+# Ignore virtual environment
+venv/
+
+# Ignore 1st ML project
+1-ML/
 
 # Python cache files
 __pycache__/
-*.py[cod]
-*$py.class
+*.pyc
 
-# Virtual environment
-venv/
-.venv/
-env/
-
-# Jupyter Notebook
+# Jupyter checkpoints
 .ipynb_checkpoints/
-
-# Environment variables
-.env
-.env.*
-
-# IDE and editor files
-.vscode/
-.idea/
-
-# Operating system files
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Python build files
-build/
-dist/
-*.egg-info/
-
-# Log files
-*.log
